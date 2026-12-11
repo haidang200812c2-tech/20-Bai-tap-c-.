@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    // Khai bao dung tich binh xang
+    double gallons = 20;
+    // So dam di duoc tren moi gallon
+    double cityMPG = 23.5;
+    double highwayMPG = 28.9;
+    // Khai bao bien luu quang duong
+    double cityDistance;
+    double highwayDistance;
+    // Tinh quang duong trong thanh pho
+    cityDistance = gallons * cityMPG;
+    // Tinh quang duong tren duong cao toc
+    highwayDistance = gallons * highwayMPG;
+    // Hien thi ket qua ra man hinh
+    cout << "Dung tich binh xang: " << gallons << " gallon" << endl;
+    cout << "Quang duong trong thanh pho: " << cityDistance << " dam" << endl;
+    cout << "Quang duong tren cao toc: " << highwayDistance << " dam" << endl;
+    return 0;
+}

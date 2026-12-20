@@ -1,0 +1,15 @@
+#include <iostream>
+#include <cstdlib>
+#include <ctime>
+using namespace std;
+int main() {
+    srand(static_cast<unsigned int>(time(nullptr)));
+    int a = rand() % 900 + 100;
+    int b = rand() % 900 + 100;
+    cout << "Hay tinh phep cong sau:\n"
+         << "  " << a << "\n+ " << b << "\n";
+    cout << "Nhan Enter de xem dap an...";
+    cin.get();
+    cout << "Dap an: " << a + b << '\n';
+    return 0;
+}
